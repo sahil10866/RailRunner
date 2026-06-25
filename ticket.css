@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: rgb(20, 61, 96); /* #143D60 */
+    overflow: scroll;
+    overflow-x: auto;
+}
+
+.wrapper {
+    width: 90%;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+
+/* Train Results Section */
+#train-results {
+    color: rgb(20, 61, 96); /* #143D60 */
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: rgba(221, 235, 157, 0.8); /* #DDEB9D with 80% opacity */
+}
+
+.hiddentable {
+    display: none;
+}
+
+/* Form Box for Ticket Search */
+.form-box_ticket {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: rgb(0, 0, 0); /* #A0C878 */
+    border-radius: 5px;
+    margin-top: 100px;
+    color: rgb(255, 255, 255); /* #DDEB9D */
+}
+
+.login-container_ticket {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.login-container_ticket .top {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-box_ticket {
+    width: 100%;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.input-field_ticket {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    box-sizing: border-box;
+    border: 2px solid rgb(20, 61, 96); /* #143D60 */
+    border-radius: 10px;
+    font-size: 16px;
+    color: rgb(20, 61, 96); /* #143D60 */
+    background-color: rgb(255, 255, 255); /* #DDEB9D */
+}
+
+.input-box_ticket i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgb(20, 61, 96); /* #143D60 */
+    font-size: 20px;
+    pointer-events: none;
+}
+
+.submit_ticket {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(235, 91, 0); /* #EB5B00 */
+    color: rgb(255, 255, 255); /* #DDEB9D */
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.submit_ticket:hover {
+    background-color: #A0C878; /* #EB5B00 with 80% opacity */
+}
+
+/* Train Cards Styling */
+#train-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.train-card {
+    background-color: rgb(255, 255, 255); /* #DDEB9D */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: calc(33.333% - 40px);
+    box-sizing: border-box;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+.train-card h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    color: rgb(20, 61, 96); /* #143D60 */
+    white-space: normal;
+}
+
+.train-card p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: rgb(20, 61, 96); /* #143D60 */
+    white-space: normal;
+}
+
+.train-card button {
+    background-color: rgb(235, 91, 0); /* #EB5B00 */
+    color: rgb(255, 255, 255); /* #DDEB9D */
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+    white-space: nowrap;
+}
+
+.train-card button:hover {
+    background-color: #A0C878; /* #EB5B00 with 80% opacity */
+}
+
+/* Suggestions Dropdown */
+.suggestions {
+    position: absolute;
+    left: 0;
+    z-index: 1000;
+    background-color: rgb(244, 255, 198); /* #DDEB9D */
+    border: 1px solid rgb(20, 61, 96); /* #143D60 */
+    border-top: none;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-height: 150px;
+    overflow-y: auto;
+    display: none;
+}
+
+.suggestions div {
+    padding: 10px;
+    cursor: pointer;
+    color: rgb(20, 61, 96); /* #143D60 */
+}
+
+.suggestions div:hover {
+    background-color: rgba(160, 200, 120, 0.5); /* #A0C878 with 50% opacity */
+}
+
+#from-suggestions, #to-suggestions {
+    width: calc(100% - 2px);
+    margin-top: -1px;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+
+    .form-box_ticket {
+        margin-top: 100px;
+    }
+
+    .login-container_ticket .top h1 {
+        font-size: 24px;
+    }
+
+    .input-field_ticket {
+        font-size: 14px;
+    }
+
+    .submit_ticket {
+        font-size: 16px;
+    }
+
+    .train-card {
+        width: 100%; /* Full width on very small screens */
+    }
+}
+
+
+.container1 {
+    position: relative;
+  }
+  
+  .track {
+    position: relative;
+    overflow:hidden;
+    width:50px;
+    height:100px;
+    border-left: 3px solid #333;
+    transform: skew(-10deg) rotateX(45deg);
+  }
+  
+  .track:before {
+    content:"";
+    position: absolute;
+    height:3px;
+    width:50px;
+    background-color: #333;
+    top:90px;
+    box-shadow: 0 0 #333, 0 -10px #333, 0 -20px #333, 0 -30px #333, 0 -40px #333, 0 -50px #333, 0 -50px #333, 0 -60px #333,0 -70px #333, 0 -80px #333, 0 -90px #333, 0 -100px #333, 0 -110px #333, 0 -120px #333, 0 -130px #333, 0 -140px #333;
+    animation: track 1s linear infinite;
+  }
+  
+  @keyframes track {
+    0% {transform: translateY(70px) rotateX(45deg);}
+    100% {transform: translateY(0px) rotateX(45deg);}
+  }
+  
+  .track:after {
+    content:"";
+    position: absolute;
+    transform: rotate(-15deg);
+    width:50px;
+    height: 120px;
+    background-color:rgba(221, 235, 157, 0.8);
+    border-left: 3px solid #333;
+    left:30px;
+    top:-10px;
+  }
+  
+  .train {
+    position: absolute;
+    width: 60px;
+    height:60px;
+    background-color: #333;
+    border-radius:15px;
+    top:0;
+    left:-13px;
+    transform-origin: bottom;
+    animation: rotate 1s linear infinite;
+  }
+  
+  .train:before {
+    content:"";
+    position: absolute;
+    background-color: #ced4da;
+    width:20px;
+    height:15px;
+    left:9px;
+    top:15px;
+    box-shadow: 22px 0 #ced4da;
+  }
+  
+  .train:after {
+    content:"";
+    position: absolute;
+    background-color: #ced4da;
+    border-radius:50%;
+    height:10px;
+    width:10px;
+    top:45px;
+    left:10px;
+    box-shadow: 30px 0px #ced4da;
+  }
+  
+  @keyframes rotate {
+    0% {transform: rotate(0);}
+    25% {transform: rotate(2deg);}
+    50% {transform: rotate(0);}
+    75% {transform: rotate(-2deg);}
+    100% {transform: rotate(0);}
+  }
